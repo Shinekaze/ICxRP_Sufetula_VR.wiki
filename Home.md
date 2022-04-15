@@ -6,7 +6,7 @@ Here we can collect and add information to flesh out our project.
 # Site Map
 
 ## Front & side view
-<img src= "https://github.com/Shinekaze/ICxRP_Sufetula_VR/blob/main/References/Images/800px-Sufeitula.png" width="450" height="450">
+<img src= "https://github.com/Shinekaze/ICxRP_Sufetula_VR/blob/main/References/Images/800px-Sufeitula.png" width="420" height="420">
 <img src="https://user-images.githubusercontent.com/93838304/163563947-2a5ea38c-0486-4c52-b388-c57c64825933.png" width="450" height="320">
 
 
