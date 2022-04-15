@@ -42,6 +42,16 @@
     * Arch over the lintel open for ventilation and light, grid to prevent entry
 
 * Walls and Columns
+    * Poor quality local limestone (copper yellow color)
+    * Stucco covering likely used to cover poor quality stone
+    * Carved stone is better quality white limestone, likely not covered
+        * Capitals, soffits, cornices
+    * Stucco from gypsum
+
+* Roof
+    * No tiles have actually been found, though framing is present
+    * Local sands and clays would result in yellow tiles, rather than typical red
+    
 
 
 
