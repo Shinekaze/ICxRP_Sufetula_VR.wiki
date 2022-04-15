@@ -2,6 +2,14 @@ Welcome to the ICxRP_Sufetula_VR wiki!
 
 Here we can collect and add information to flesh out our project.
 
+***
+# Site Map
+
+![Map of Sbeitla](https://github.com/Shinekaze/ICxRP_Sufetula_VR/blob/main/References/Images/800px-Sufeitula.png)
+
+***
+
+
 # Monuments
 * [Capitoline Forum](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Capitoline-Forum)
     * [Arch of Antoninus Pius](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Arch-of-Antoninus-Pius)
