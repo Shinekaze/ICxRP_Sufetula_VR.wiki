@@ -5,6 +5,11 @@
 * Left temple (when facing the temples from the plaza)
 * Statue in niche at rear
 * Each side wall has 3 small niches for statues of nereids, nymphs, or other reliefs.
+* Minerva
+    * Goddess of war strategy, intelligence, and art
+    * Patron of craftsmen
+    * Symbols: Helmet, spear, aegis of a Gorgon's head
+    * Depicted standing, spear in hand
 
 
 ***
