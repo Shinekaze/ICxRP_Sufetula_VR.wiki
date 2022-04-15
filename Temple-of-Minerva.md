@@ -1,1 +1,12 @@
-TDB
+![image](https://user-images.githubusercontent.com/37072912/163586738-de023862-bd80-4334-82b0-8d9ad4b1d671.png)
+
+# Info
+
+* Left temple (when facing the temples from the plaza)
+* Statue in niche at rear
+* Each side wall has 3 small niches for statues of nereids, nymphs, or other reliefs.
+
+
+***
+
+# Reference Images
