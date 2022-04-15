@@ -8,4 +8,5 @@
     * [Great Bath](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Great-Bath)
     * [Theatre](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Theatre)
     * [Bridge/Aqueduct](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Bridge-Aqueduct)
-* Other
+* Information
+    * [Reference - Links](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Reference-Links)
