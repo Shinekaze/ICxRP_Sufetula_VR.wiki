@@ -2,8 +2,14 @@
 
 
 ***
-
-Dedicated to Antoninus Pius, adopted son of emperor Hadrian, and adoptive father of Marcus Aurelius. 
+# Info
+* Dedicated to Antoninus Pius and his two sons around 139 CE
+* 2 shallow niches (40 cm deep)
+    * Contained bas-reliefs
+* Columns on front only partially protrude from wall (joined)
+* 4 steps up
+* Covered with a roof
+* Thin profile of the wall suggests that no statues were placed on top
 
 
 ***
