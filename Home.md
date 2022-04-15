@@ -21,3 +21,10 @@ Here we can collect and add information to flesh out our project.
 * [Theatre](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Theatre)
 * [Bridge/Aqueduct](https://github.com/Shinekaze/ICxRP_Sufetula_VR/wiki/Bridge-Aqueduct)
 
+***
+
+
+# References
+
+References and pictures can be collected in our Github repository here:
+[Repository - References](https://github.com/Shinekaze/ICxRP_Sufetula_VR/tree/main/References)
