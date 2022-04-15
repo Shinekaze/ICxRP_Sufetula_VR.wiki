@@ -10,6 +10,19 @@
 
 # Info
 * 3 Temples: Jupiter (center), Juno, Minerva
+    * Exterior columns: only half columns, joined with rings to the wall
+
+* Arched Buildings
+    * Adjacent to the temples of Minerva and Juno
+    * Function unknown
+    * Groin barrel vaults
+    * Attached directly to the exterior walls of the temples
+    * Semi-circular window for lighting
+    * columns to support the barrel vaults
+
+![image](https://user-images.githubusercontent.com/37072912/163590006-ead440bc-ea94-43cf-a441-f07934be1cce.png)
+
+
 * Forum
     * Outer wall: 70m long x 67m wide
     * Courtyard (limestone flagstones): 37m x 34m
@@ -17,6 +30,19 @@
     * Columns (Corinthian): 5.5m total height
     * Side Aisles: 6m wide on each side of courtyard
     * Small Rooms at side aisles: between 4m to 5m wide
+
+* Curia
+    * Meeting room for the city council
+    * Extreme upper left building
+    * 15.4m x 8.8m
+    * At rear, niche large enough to hold a statue (colored marble found here)
+
+* Doors
+    * Double wooden doors, squared
+    * Arch over the lintel open for ventilation and light, grid to prevent entry
+
+* Walls and Columns
+
 
 
 ***
