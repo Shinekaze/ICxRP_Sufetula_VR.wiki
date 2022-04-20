@@ -12,3 +12,9 @@ Info: Page contains useful views of Sbeitla in antiquity
 
 
 ***
+
+## Other Links
+
+[Reconstitution de la ville romaine de sbeitla](https://www.youtube.com/watch?v=mPQcxiA4JYs)
+
+Info: Youtube Video presented by the agency
