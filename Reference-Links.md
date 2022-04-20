@@ -1,5 +1,5 @@
 ## Technical Links
-[3d printing in STL format] (https://www.myminifactory.com/)
+[3D printing in STL format](https://www.myminifactory.com/)
 
 Info: Page contains useful 3D prints in STL format 
 
