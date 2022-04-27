@@ -10,6 +10,10 @@ Info: Page contains useful 3D prints in STL format
 
 Info: Page contains useful views of Sbeitla in antiquity
 
+[Princeton Encyclopedia of Classical Sites - Sufetula](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0006:entry=sufetula)
+
+Info: Page contains descriptions of the site's buildings, excavations, and stratigraphy. 
+
 
 ***
 
