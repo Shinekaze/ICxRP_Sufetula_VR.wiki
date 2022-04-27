@@ -14,6 +14,9 @@ Info: Page contains useful views of Sbeitla in antiquity
 
 Info: Page contains descriptions of the site's buildings, excavations, and stratigraphy. 
 
+https://whc.unesco.org/en/tentativelists/6537/
+https://www.persee.fr/doc/efr_0000-0000_1990_act_134_1_3889
+https://tunisiepatrimoine.tn/sites/site-archeologique-de-sbeitla/
 
 ***
 
