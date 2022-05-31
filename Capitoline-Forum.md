@@ -2,7 +2,7 @@
 
 ***
 # Site Map
-![image](https://user-images.githubusercontent.com/37072912/163584211-80f5c508-050d-4b65-9270-c105d949c0b4.png)
+![image](https://user-images.githubusercontent.com/93838304/171182387-0a8d8907-2627-4f0c-841c-b3424b1e4e50.png)
 ![image](https://user-images.githubusercontent.com/37072912/163584731-17795f4a-2aed-4665-83d9-5f458104449c.png)
 
 ***
