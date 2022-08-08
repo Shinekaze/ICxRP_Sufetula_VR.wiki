@@ -7,6 +7,8 @@
 
 
 ![image](https://user-images.githubusercontent.com/37072912/163584731-17795f4a-2aed-4665-83d9-5f458104449c.png)
+![grafik](https://user-images.githubusercontent.com/93838304/183367938-c088f907-8df0-4458-8d64-04d63899bc89.png)
+![grafik](https://user-images.githubusercontent.com/93838304/183367995-c17ebda1-ae8f-483f-8427-bf95afe05458.png)
 
 ***
 
