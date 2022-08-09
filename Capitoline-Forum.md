@@ -71,6 +71,5 @@
 
 ***
 # Surrounding map
-![grafik](https://user-images.githubusercontent.com/93838304/183367324-0e54831c-bf3e-4fcd-ac3d-d4ff83e9e2f9.png)
-![grafik](https://user-images.githubusercontent.com/93838304/183367348-68bac28d-5515-4840-8d7f-e13841128708.png)
+
 
